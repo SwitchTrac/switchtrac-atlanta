@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwitchTrac — Atlanta MARTA Starter Stations</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      max-width: 760px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.5;
+    }
+    header {
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { margin: 0 0 0.25rem; font-size: 1.75rem; }
+    .subtitle { color: #475569; margin: 0; }
+    .station-list { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+    .station-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .station-name { font-weight: 700; font-size: 1.05rem; }
+    .station-id { font-family: monospace; font-size: 0.85rem; color: #64748b; }
+    .lines { font-size: 0.9rem; font-weight: 600; color: #1e293b; }
+    .coords { font-family: monospace; font-size: 0.85rem; color: #475569; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SwitchTrac — Atlanta (MARTA Rail)</h1>
+    <p class="subtitle">Stage 1 Starter Stations · Car-Free, Walkability-First Job Indexing</p>
+  </header>
+
+  <main>
+    <ul class="station-list">
+      <li class="station-card">
+        <div>
+          <div class="station-name">Midtown Station</div>
+          <div class="station-id">MIDTOWN_STN · Red / Gold</div>
+        </div>
+        <div class="coords">33.781121, -84.386345</div>
+      </li>
+      <li class="station-card">
+        <div>
+          <div class="station-name">Five Points Station</div>
+          <div class="station-id">FIVE_POINTS_STN · Red / Gold / Blue / Green</div>
+        </div>
+        <div class="coords">33.753870, -84.391570</div>
+      </li>
+      <li class="station-card">
+        <div>
+          <div class="station-name">Peachtree Center Station</div>
+          <div class="station-id">PEACHTREE_CTR · Red / Gold</div>
+        </div>
+        <div class="coords">33.759677, -84.387548</div>
+      </li>
+      <li class="station-card">
+        <div>
+          <div class="station-name">Arts Center Station</div>
+          <div class="station-id">ARTS_CTR_STN · Red / Gold</div>
+        </div>
+        <div class="coords">33.789705, -84.387789</div>
+      </li>
+      <li class="station-card">
+        <div>
+          <div class="station-name">Lindbergh Center Station</div>
+          <div class="station-id">LINDBERGH_STN · Red / Gold</div>
+        </div>
+        <div class="coords">33.821995, -84.367447</div>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
